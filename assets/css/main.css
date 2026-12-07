@@ -2900,7 +2900,10 @@
 
 /* Work */
 
-	#work .row.images .image {
+	#work .row.images .image,
+	#work2 .row.images .image,
+	#work3 .row.images .image,
+	#work4 .row.images .image {
 		-moz-transition: all 1s ease;
 		-webkit-transition: all 1s ease;
 		-ms-transition: all 1s ease;
@@ -2915,23 +2918,38 @@
 		opacity: 1.0;
 	}
 
-	#work .row.images.inactive .image {
+	#work .row.images.inactive .image,
+	#work2 .row.images.inactive .image,
+	#work3 .row.images.inactive .image,
+	#work4 .row.images.inactive .image {
 		opacity: 0;
 	}
 
-		#work .row.images.inactive .image.from-left {
+		#work .row.images.inactive .image.from-left,
+		#work2 .row.images.inactive .image.from-left,
+		#work3 .row.images.inactive .image.from-left,
+		#work4 .row.images.inactive .image.from-left {
 			left: -14em;
 		}
 
-		#work .row.images.inactive .image.from-right {
+		#work .row.images.inactive .image.from-right,
+		#work2 .row.images.inactive .image.from-right,
+		#work3 .row.images.inactive .image.from-right,
+		#work4 .row.images.inactive .image.from-right {
 			left: 14em;
 		}
 
-		#work .row.images.inactive .image.from-top {
+		#work .row.images.inactive .image.from-top,
+		#work2 .row.images.inactive .image.from-top,
+		#work3 .row.images.inactive .image.from-top,
+		#work4 .row.images.inactive .image.from-top {
 			top: -7em;
 		}
 
-		#work .row.images.inactive .image.from-bottom {
+		#work .row.images.inactive .image.from-bottom,
+		#work2 .row.images.inactive .image.from-bottom,
+		#work3 .row.images.inactive .image.from-bottom,
+		#work4 .row.images.inactive .image.from-bottom {
 			top: 7em;
 		}
 
