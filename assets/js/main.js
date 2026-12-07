@@ -100,7 +100,7 @@
 							});
 
 					// Work.
-						$('#work')
+						$('#work, #work2, #work3, #work4')
 							.scrollex({
 								top:		'40vh',
 								bottom:		'30vh',
@@ -176,7 +176,7 @@
 							.unscrollex();
 
 					// Work.
-						$('#work')
+						$('#work, #work2, #work3, #work4')
 							.unscrollex();
 
 					// Contact.
